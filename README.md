@@ -65,11 +65,10 @@ O objetivo do projeto é estruturar de forma clara e organizada as entidades e r
 ---
 
 ## 📷 Diagrama
-O diagrama conceitual completo está disponível na imagem:
+O diagrama conceitual completo está disponível na imagem abaixo:
 
 <img width="959" height="1248" alt="Projeto Conceitual BD - Ecommerce" src="https://github.com/user-attachments/assets/a06f7932-227c-4b81-a436-261815e07fe0" />
 
 ---
 
-**Autor:** Wesley Calsonari Nogueira  
-**Licença:** MIT
+**Autor:** Wesley Calsonari Nogueira
